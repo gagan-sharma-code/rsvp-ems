@@ -1,0 +1,24 @@
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+:root {
+  --btn-padding: 10px 16px;
+  --input-padding: 10px 12px;
+  --btn-margin: 10px;
+  --div-margin: 5px;
+}
+
+
+button {
+  padding: var(--btn-padding);
+  margin: var(--btn-margin);
+}
+
+div{
+    margin: var(--div-margin);
+}
+
+input{
+    padding: var(--input-padding)
+}
